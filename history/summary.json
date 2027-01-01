@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ale.world.ico",
     "slug": "ale-world",
     "status": "down",
-    "uptime": "28.37%",
+    "uptime": "28.36%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 428,
-    "timeDay": 303,
-    "timeWeek": 241,
-    "timeMonth": 245,
-    "timeYear": 340,
+    "time": 425,
+    "timeDay": 136,
+    "timeWeek": 231,
+    "timeMonth": 242,
+    "timeYear": 338,
     "dailyMinutesDown": {
-      "2026-12-31": 298,
+      "2027-01-01": 320,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -379,8 +380,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   }
 ]
